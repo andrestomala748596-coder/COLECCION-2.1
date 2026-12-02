@@ -20,13 +20,13 @@
       "https://vimeos.net/embed-v7hdakih9470.html"
     ],
     "METODO": "AUTOMATICO",
-    "URLS_DIRECTAS": [],
-    "URL_DIRECTA": "",
-    "_EXTRACTED_BY_URL": {},
-    "_EXTRACTION_ERRORS": [
-      "ReadTimeout: HTTPSConnectionPool(host='vimeos.net', port=443): Read timed out. (read timeout=30)",
-      "No se pudo extraer y validar: https://vimeos.net/embed-v7hdakih9470.html"
-    ]
+    "URLS_DIRECTAS": [
+      "https://p6.vimeos.zip/hls2/03/00010/v7hdakih9470_,n,h,.urlset/master.m3u8?t=XoR11njX55Y32FHoaXbUaH--LhBb3E2QAY7q8b3ET1E&s=1796209478&e=43200&v=477008932&srv=s10&i=0.0&sp=0&fr=v7hdakih9470&r=e"
+    ],
+    "URL_DIRECTA": "https://p6.vimeos.zip/hls2/03/00010/v7hdakih9470_,n,h,.urlset/master.m3u8?t=XoR11njX55Y32FHoaXbUaH--LhBb3E2QAY7q8b3ET1E&s=1796209478&e=43200&v=477008932&srv=s10&i=0.0&sp=0&fr=v7hdakih9470&r=e",
+    "_EXTRACTED_BY_URL": {
+      "https://vimeos.net/embed-v7hdakih9470.html": "https://p6.vimeos.zip/hls2/03/00010/v7hdakih9470_,n,h,.urlset/master.m3u8?t=XoR11njX55Y32FHoaXbUaH--LhBb3E2QAY7q8b3ET1E&s=1796209478&e=43200&v=477008932&srv=s10&i=0.0&sp=0&fr=v7hdakih9470&r=e"
+    }
   },
   {
     "CATEGORIA": "2026",
@@ -49,13 +49,12 @@
       "https://ok.ru/video/15544357030638"
     ],
     "METODO": "MANUAL",
-    "URLS_DIRECTAS": [
-      "https://ok6-11.vkuser.net/?expires=1796211049110&srcIp=20.106.197.92&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=CYmnxhm3_mk&ct=0&urls=176.112.172.31%3B185.180.203.95&clientType=0&zs=43&id=17537319635694&scl=5"
-    ],
-    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1796211049110&srcIp=20.106.197.92&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=CYmnxhm3_mk&ct=0&urls=176.112.172.31%3B185.180.203.95&clientType=0&zs=43&id=17537319635694&scl=5",
-    "_EXTRACTED_BY_URL": {
-      "https://ok.ru/video/15544357030638": "https://ok6-11.vkuser.net/?expires=1796211049110&srcIp=20.106.197.92&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=CYmnxhm3_mk&ct=0&urls=176.112.172.31%3B185.180.203.95&clientType=0&zs=43&id=17537319635694&scl=5"
-    }
+    "URLS_DIRECTAS": [],
+    "URL_DIRECTA": "",
+    "_EXTRACTED_BY_URL": {},
+    "_EXTRACTION_ERRORS": [
+      "No se pudo extraer y validar: https://ok.ru/video/15544357030638"
+    ]
   },
   {
     "CATEGORIA": "2026",
@@ -137,11 +136,11 @@
     ],
     "METODO": "AUTOMATICO",
     "URLS_DIRECTAS": [
-      "https://s8.vimeos.net/hls2/03/00007/gbjdqxg2thzt_,n,h,.urlset/master.m3u8?t=csxw5qWdSdr14yaR2bqj-N-kj6bNIyA25cDFRVPsvn4&s=1796124568&e=43200&v=474798421&i=0.0&sp=0&fr=gbjdqxg2thzt&r=e"
+      "https://s8.vimeos.net/hls2/03/00007/gbjdqxg2thzt_,n,h,.urlset/master.m3u8?t=NaxaBj4jh5hZvcOmvRYgmJRl0TGlUtYRbutvLSnONsU&s=1796209483&e=43200&v=477008975&i=0.0&sp=0&fr=gbjdqxg2thzt&r=e"
     ],
-    "URL_DIRECTA": "https://s8.vimeos.net/hls2/03/00007/gbjdqxg2thzt_,n,h,.urlset/master.m3u8?t=csxw5qWdSdr14yaR2bqj-N-kj6bNIyA25cDFRVPsvn4&s=1796124568&e=43200&v=474798421&i=0.0&sp=0&fr=gbjdqxg2thzt&r=e",
+    "URL_DIRECTA": "https://s8.vimeos.net/hls2/03/00007/gbjdqxg2thzt_,n,h,.urlset/master.m3u8?t=NaxaBj4jh5hZvcOmvRYgmJRl0TGlUtYRbutvLSnONsU&s=1796209483&e=43200&v=477008975&i=0.0&sp=0&fr=gbjdqxg2thzt&r=e",
     "_EXTRACTED_BY_URL": {
-      "https://vimeos.net/embed-gbjdqxg2thzt.html": "https://s8.vimeos.net/hls2/03/00007/gbjdqxg2thzt_,n,h,.urlset/master.m3u8?t=csxw5qWdSdr14yaR2bqj-N-kj6bNIyA25cDFRVPsvn4&s=1796124568&e=43200&v=474798421&i=0.0&sp=0&fr=gbjdqxg2thzt&r=e"
+      "https://vimeos.net/embed-gbjdqxg2thzt.html": "https://s8.vimeos.net/hls2/03/00007/gbjdqxg2thzt_,n,h,.urlset/master.m3u8?t=NaxaBj4jh5hZvcOmvRYgmJRl0TGlUtYRbutvLSnONsU&s=1796209483&e=43200&v=477008975&i=0.0&sp=0&fr=gbjdqxg2thzt&r=e"
     }
   },
   {
@@ -165,12 +164,13 @@
       "https://vimeos.net/embed-keryjncteims.html"
     ],
     "METODO": "AUTOMATICO",
-    "URLS_DIRECTAS": [],
-    "URL_DIRECTA": "",
-    "_EXTRACTED_BY_URL": {},
-    "_EXTRACTION_ERRORS": [
-      "No se pudo extraer y validar: https://vimeos.net/embed-keryjncteims.html"
-    ]
+    "URLS_DIRECTAS": [
+      "https://s11.vimeos.net/hls2/03/00006/keryjncteims_,n,h,.urlset/master.m3u8?t=hBkz_Pl3RGbErn115IGh1tpd03kbGlluKTPw0XQLqXE&s=1796209485&e=43200&v=477008991&i=0.0&sp=0&fr=keryjncteims&r=e"
+    ],
+    "URL_DIRECTA": "https://s11.vimeos.net/hls2/03/00006/keryjncteims_,n,h,.urlset/master.m3u8?t=hBkz_Pl3RGbErn115IGh1tpd03kbGlluKTPw0XQLqXE&s=1796209485&e=43200&v=477008991&i=0.0&sp=0&fr=keryjncteims&r=e",
+    "_EXTRACTED_BY_URL": {
+      "https://vimeos.net/embed-keryjncteims.html": "https://s11.vimeos.net/hls2/03/00006/keryjncteims_,n,h,.urlset/master.m3u8?t=hBkz_Pl3RGbErn115IGh1tpd03kbGlluKTPw0XQLqXE&s=1796209485&e=43200&v=477008991&i=0.0&sp=0&fr=keryjncteims&r=e"
+    }
   },
   {
     "CATEGORIA": "2026",
@@ -194,11 +194,11 @@
     ],
     "METODO": "MANUAL",
     "URLS_DIRECTAS": [
-      "https://ok6-11.vkuser.net/?expires=1796211055959&srcIp=20.106.197.92&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=oLVxium-PyU&ct=0&urls=178.237.23.7%3B176.112.172.9&clientType=0&zs=43&id=16861860268782"
+      "https://ok6-11.vkuser.net/?expires=1796295898513&srcIp=20.120.183.68&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=KeEyCGQ6mys&ct=0&urls=178.237.23.7%3B176.112.172.9&clientType=0&zs=43&id=16861860268782"
     ],
-    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1796211055959&srcIp=20.106.197.92&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=oLVxium-PyU&ct=0&urls=178.237.23.7%3B176.112.172.9&clientType=0&zs=43&id=16861860268782",
+    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1796295898513&srcIp=20.120.183.68&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=KeEyCGQ6mys&ct=0&urls=178.237.23.7%3B176.112.172.9&clientType=0&zs=43&id=16861860268782",
     "_EXTRACTED_BY_URL": {
-      "https://ok.ru/video/15153776757486": "https://ok6-11.vkuser.net/?expires=1796211055959&srcIp=20.106.197.92&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=oLVxium-PyU&ct=0&urls=178.237.23.7%3B176.112.172.9&clientType=0&zs=43&id=16861860268782"
+      "https://ok.ru/video/15153776757486": "https://ok6-11.vkuser.net/?expires=1796295898513&srcIp=20.120.183.68&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=KeEyCGQ6mys&ct=0&urls=178.237.23.7%3B176.112.172.9&clientType=0&zs=43&id=16861860268782"
     }
   },
   {
@@ -223,11 +223,11 @@
     ],
     "METODO": "MANUAL",
     "URLS_DIRECTAS": [
-      "https://ok6-11.vkuser.net/?expires=1796211057899&srcIp=20.106.197.92&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=yvo_nn_Iy_w&ct=0&urls=178.237.23.30%3B176.112.172.9&clientType=0&zs=43&id=17348783639278&scl=5"
+      "https://ok6-11.vkuser.net/?expires=1796295901318&srcIp=20.120.183.68&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=QD2jM2180co&ct=0&urls=178.237.23.30%3B95.163.35.124&clientType=0&zs=43&id=17348783639278&scl=5"
     ],
-    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1796211057899&srcIp=20.106.197.92&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=yvo_nn_Iy_w&ct=0&urls=178.237.23.30%3B176.112.172.9&clientType=0&zs=43&id=17348783639278&scl=5",
+    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1796295901318&srcIp=20.120.183.68&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=QD2jM2180co&ct=0&urls=178.237.23.30%3B95.163.35.124&clientType=0&zs=43&id=17348783639278&scl=5",
     "_EXTRACTED_BY_URL": {
-      "https://ok.ru/video/15434395880174": "https://ok6-11.vkuser.net/?expires=1796211057899&srcIp=20.106.197.92&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=yvo_nn_Iy_w&ct=0&urls=178.237.23.30%3B176.112.172.9&clientType=0&zs=43&id=17348783639278&scl=5"
+      "https://ok.ru/video/15434395880174": "https://ok6-11.vkuser.net/?expires=1796295901318&srcIp=20.120.183.68&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=QD2jM2180co&ct=0&urls=178.237.23.30%3B95.163.35.124&clientType=0&zs=43&id=17348783639278&scl=5"
     }
   },
   {
@@ -252,11 +252,11 @@
     ],
     "METODO": "MANUAL",
     "URLS_DIRECTAS": [
-      "https://vd700.okcdn.ru/?expires=1796211060574&srcIp=20.106.197.92&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=3&sig=dEdiHK1oXis&ct=0&urls=185.226.55.121&clientType=0&zs=43&id=9154289863255&rjr=8"
+      "https://vd700.okcdn.ru/?expires=1796295904521&srcIp=20.120.183.68&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=3&sig=ARREP3Lelcc&ct=0&urls=185.226.55.121&clientType=0&zs=43&id=9154289863255&rjr=8"
     ],
-    "URL_DIRECTA": "https://vd700.okcdn.ru/?expires=1796211060574&srcIp=20.106.197.92&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=3&sig=dEdiHK1oXis&ct=0&urls=185.226.55.121&clientType=0&zs=43&id=9154289863255&rjr=8",
+    "URL_DIRECTA": "https://vd700.okcdn.ru/?expires=1796295904521&srcIp=20.120.183.68&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=3&sig=ARREP3Lelcc&ct=0&urls=185.226.55.121&clientType=0&zs=43&id=9154289863255&rjr=8",
     "_EXTRACTED_BY_URL": {
-      "http://ok.ru/video/10286778747479": "https://vd700.okcdn.ru/?expires=1796211060574&srcIp=20.106.197.92&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=3&sig=dEdiHK1oXis&ct=0&urls=185.226.55.121&clientType=0&zs=43&id=9154289863255&rjr=8"
+      "http://ok.ru/video/10286778747479": "https://vd700.okcdn.ru/?expires=1796295904521&srcIp=20.120.183.68&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=3&sig=ARREP3Lelcc&ct=0&urls=185.226.55.121&clientType=0&zs=43&id=9154289863255&rjr=8"
     }
   },
   {
@@ -338,11 +338,11 @@
     ],
     "METODO": "MANUAL",
     "URLS_DIRECTAS": [
-      "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=HqguUheh0eglF5udf5XDTg%3D%3D%2C1796211068"
+      "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=LcGv_QdNPt39tIMlRdXChw%3D%3D%2C1796295913"
     ],
-    "URL_DIRECTA": "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=HqguUheh0eglF5udf5XDTg%3D%3D%2C1796211068",
+    "URL_DIRECTA": "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=LcGv_QdNPt39tIMlRdXChw%3D%3D%2C1796295913",
     "_EXTRACTED_BY_URL": {
-      "https://www.tokyvideo.com/es/video/gigimadagascar-3-los-fugitivos-2012-latino-3": "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=HqguUheh0eglF5udf5XDTg%3D%3D%2C1796211068"
+      "https://www.tokyvideo.com/es/video/gigimadagascar-3-los-fugitivos-2012-latino-3": "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=LcGv_QdNPt39tIMlRdXChw%3D%3D%2C1796295913"
     }
   },
   {
@@ -453,12 +453,12 @@
     ],
     "METODO": "MANUAL",
     "_EXTRACTED_BY_URL": {
-      "https://www.tokyvideo.com/es/video/la-cabra-que-cambio-el-juego-goat": "https://cdnst97.tokyvideo.com/videos/898/898196/mp4/3152acc8b75c6e15fc80a3843767f4c254daf48076fdf940d72fd2a4a96da77b.mp4?secure=vOzSUIc0TjYgQglzsWZV-Q%3D%3D%2C1796211305"
+      "https://www.tokyvideo.com/es/video/la-cabra-que-cambio-el-juego-goat": "https://cdnst97.tokyvideo.com/videos/898/898196/mp4/3152acc8b75c6e15fc80a3843767f4c254daf48076fdf940d72fd2a4a96da77b.mp4?secure=ALhvyUlSMtthkGdLL7cUgg%3D%3D%2C1796296130"
     },
     "URLS_DIRECTAS": [
-      "https://cdnst97.tokyvideo.com/videos/898/898196/mp4/3152acc8b75c6e15fc80a3843767f4c254daf48076fdf940d72fd2a4a96da77b.mp4?secure=vOzSUIc0TjYgQglzsWZV-Q%3D%3D%2C1796211305"
+      "https://cdnst97.tokyvideo.com/videos/898/898196/mp4/3152acc8b75c6e15fc80a3843767f4c254daf48076fdf940d72fd2a4a96da77b.mp4?secure=ALhvyUlSMtthkGdLL7cUgg%3D%3D%2C1796296130"
     ],
-    "URL_DIRECTA": "https://cdnst97.tokyvideo.com/videos/898/898196/mp4/3152acc8b75c6e15fc80a3843767f4c254daf48076fdf940d72fd2a4a96da77b.mp4?secure=vOzSUIc0TjYgQglzsWZV-Q%3D%3D%2C1796211305"
+    "URL_DIRECTA": "https://cdnst97.tokyvideo.com/videos/898/898196/mp4/3152acc8b75c6e15fc80a3843767f4c254daf48076fdf940d72fd2a4a96da77b.mp4?secure=ALhvyUlSMtthkGdLL7cUgg%3D%3D%2C1796296130"
   },
   {
     "CATEGORIA": "2026",

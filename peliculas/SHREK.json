@@ -105,13 +105,12 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4198934055529"
     ],
-    "URL_DIRECTA": "https://vd685.okcdn.ru/?expires=1796210029384&srcIp=20.106.197.92&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.1&type=5&sig=zoPs9ALN5Sg&ct=0&urls=178.237.23.2&clientType=0&zs=43&id=3276784994921&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd685.okcdn.ru/?expires=1796210029384&srcIp=20.106.197.92&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.1&type=5&sig=zoPs9ALN5Sg&ct=0&urls=178.237.23.2&clientType=0&zs=43&id=3276784994921&rjr=8"
-    ],
-    "_EXTRACTED_BY_URL": {
-      "https://ok.ru/video/4198934055529": "https://vd685.okcdn.ru/?expires=1796210029384&srcIp=20.106.197.92&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.1&type=5&sig=zoPs9ALN5Sg&ct=0&urls=178.237.23.2&clientType=0&zs=43&id=3276784994921&rjr=8"
-    }
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": [],
+    "_EXTRACTED_BY_URL": {},
+    "_EXTRACTION_ERRORS": [
+      "No se pudo extraer y validar: https://ok.ru/video/4198934055529"
+    ]
   },
   {
     "CATEGORIA": "SHREK",
@@ -132,12 +131,12 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4190108322409"
     ],
-    "URL_DIRECTA": "https://vd760.okcdn.ru/?expires=1796210036319&srcIp=20.106.197.92&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=qgyxIpFZ7t8&ct=0&urls=178.237.29.9&clientType=0&zs=43&id=3266623965801&rjr=8",
+    "URL_DIRECTA": "https://vd760.okcdn.ru/?expires=1796295343489&srcIp=20.120.183.68&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=aKifJ1TfFTc&ct=0&urls=176.112.172.77&clientType=0&zs=43&id=3266623965801&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd760.okcdn.ru/?expires=1796210036319&srcIp=20.106.197.92&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=qgyxIpFZ7t8&ct=0&urls=178.237.29.9&clientType=0&zs=43&id=3266623965801&rjr=8"
+      "https://vd760.okcdn.ru/?expires=1796295343489&srcIp=20.120.183.68&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=aKifJ1TfFTc&ct=0&urls=176.112.172.77&clientType=0&zs=43&id=3266623965801&rjr=8"
     ],
     "_EXTRACTED_BY_URL": {
-      "https://ok.ru/video/4190108322409": "https://vd760.okcdn.ru/?expires=1796210036319&srcIp=20.106.197.92&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=qgyxIpFZ7t8&ct=0&urls=178.237.29.9&clientType=0&zs=43&id=3266623965801&rjr=8"
+      "https://ok.ru/video/4190108322409": "https://vd760.okcdn.ru/?expires=1796295343489&srcIp=20.120.183.68&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=aKifJ1TfFTc&ct=0&urls=176.112.172.77&clientType=0&zs=43&id=3266623965801&rjr=8"
     }
   },
   {
@@ -162,11 +161,11 @@
     ],
     "METODO": "MANUAL",
     "URLS_DIRECTAS": [
-      "https://ok6-3.vkuser.net/?expires=1796210711297&srcIp=20.106.197.92&pr=10&srcAg=CHROME&ms=95.142.206.130&type=3&sig=W1Jm0Vtherg&ct=0&urls=185.180.203.68%3B178.237.23.83&clientType=0&zs=43&id=17351287048942&scl=5"
+      "https://ok6-3.vkuser.net/?expires=1796295759259&srcIp=20.120.183.68&pr=10&srcAg=CHROME&ms=95.142.206.130&type=3&sig=C5HE_jYIL74&ct=0&urls=185.180.203.68%3B178.237.23.83&clientType=0&zs=43&id=17351287048942&scl=5"
     ],
-    "URL_DIRECTA": "https://ok6-3.vkuser.net/?expires=1796210711297&srcIp=20.106.197.92&pr=10&srcAg=CHROME&ms=95.142.206.130&type=3&sig=W1Jm0Vtherg&ct=0&urls=185.180.203.68%3B178.237.23.83&clientType=0&zs=43&id=17351287048942&scl=5",
+    "URL_DIRECTA": "https://ok6-3.vkuser.net/?expires=1796295759259&srcIp=20.120.183.68&pr=10&srcAg=CHROME&ms=95.142.206.130&type=3&sig=C5HE_jYIL74&ct=0&urls=185.180.203.68%3B178.237.23.83&clientType=0&zs=43&id=17351287048942&scl=5",
     "_EXTRACTED_BY_URL": {
-      "https://ok.ru/video/15436367268590": "https://ok6-3.vkuser.net/?expires=1796210711297&srcIp=20.106.197.92&pr=10&srcAg=CHROME&ms=95.142.206.130&type=3&sig=W1Jm0Vtherg&ct=0&urls=185.180.203.68%3B178.237.23.83&clientType=0&zs=43&id=17351287048942&scl=5"
+      "https://ok.ru/video/15436367268590": "https://ok6-3.vkuser.net/?expires=1796295759259&srcIp=20.120.183.68&pr=10&srcAg=CHROME&ms=95.142.206.130&type=3&sig=C5HE_jYIL74&ct=0&urls=185.180.203.68%3B178.237.23.83&clientType=0&zs=43&id=17351287048942&scl=5"
     }
   }
 ]
