@@ -28552,5 +28552,27 @@
       "https://ok.ru/video/3041678264949"
     ],
     "METODO": "MANUAL"
+  },
+  {
+    "CATEGORIA": "GENERAL",
+    "TMDB_ID": 8681,
+    "ID_VIDEO": null,
+    "PLATAFORMA": "videa.hu",
+    "TITULO": "Búsqueda implacable",
+    "FECHA": "2008-02-18",
+    "PORTADA": "https://image.tmdb.org/t/p/w500/788s1cqkkrCNAcRVqQlQyvdVyUL.jpg",
+    "BACKDROP": "https://image.tmdb.org/t/p/w500/ysCmtf9Y9fLDChZ88PXId5RbLP1.jpg",
+    "GENERO": "Acción, Suspense",
+    "RATING": 7.42,
+    "DURACION": 93,
+    "FRASE_PROMOCIONAL": "El tiempo se está agotando.",
+    "SINOPSIS": "Bryan Mills (Liam Neeson) es un agente especial jubilado. Pero cuando su hija Kim (Maggie Grace) es secuestrada en París por una organización criminal albanokosovar, tendrá que volver a la acción para intentar salvarla. La banda se dedica a una red de trata de blancas, por lo que Mills sabe que sólo dispone de unas horas para conseguir rescatarla antes de que se pierda el rastro de su hija.",
+    "ACTORES": "  • Liam Neeson (Bryan Mills)\n  • Maggie Grace (Kim Mills)\n  • Famke Janssen (Lenore St. John)\n  • Olivier Rabourdin (Jean-Claude Pitrel)\n  • Katie Cassidy (Amanda)",
+    "DIRECTOR": "Pierre Morel",
+    "TRAILER": "No disponible",
+    "URLS": [
+      "https://videa.hu/videok/film-animacio/busqueda-implacable-61PmGsR5JrgMFRC0"
+    ],
+    "METODO": "MANUAL"
   }
 ]
