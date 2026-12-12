@@ -53,19 +53,38 @@ jobs:
       - name: Verificar que urls.txt siga intacto
         run: git diff --exit-code -- urls.txt
       - name: Guardar JSON generados en GitHub
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A -- peliculas category_list.json
           if git diff --cached --quiet; then
             echo "No hay cambios en los JSON."
-          else
-            git commit -m "Actualizar catálogo extraído [skip ci]"
-            # Integrar commits nuevos de main antes de publicar para evitar non-fast-forward.
-            git fetch origin "$GITHUB_REF_NAME"
-            git rebase "origin/$GITHUB_REF_NAME"
-            git push origin "HEAD:$GITHUB_REF_NAME"
+            exit 0
           fi
+
+          git commit -m "Actualizar catálogo extraído [skip ci]"
+
+          # El extractor puede tardar y main puede recibir cambios durante la ejecución.
+          # Rebasar favoreciendo el JSON recién generado, sin forzar ni borrar commits remotos.
+          for intento in 1 2 3; do
+            echo "Sincronización con GitHub: intento $intento/3"
+            git fetch origin "$GITHUB_REF_NAME"
+            git rebase -X theirs "origin/$GITHUB_REF_NAME"
+
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "JSON guardados correctamente en GitHub."
+              exit 0
+            fi
+
+            if [ "$intento" -lt 3 ]; then
+              echo "La rama cambió durante el push; se volverá a sincronizar."
+            fi
+          done
+
+          echo "::error::No se pudo guardar el catálogo después de 3 intentos."
+          exit 1
       - name: Preparar catálogo para Supabase
         env:
           GITHUB_SHA: ${{ github.sha }}
