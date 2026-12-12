@@ -141,30 +141,136 @@ def _quality(video):
 
 
 def _extract_okru(url):
-    headers = {"User-Agent": USER_AGENT, "Referer": "https://ok.ru/", "Accept-Language": "es,en;q=0.8"}
-    response = requests.get(url, headers=headers, timeout=TIMEOUT)
-    response.raise_for_status()
-    text = html.unescape(response.text).replace(r"\/", "/")
-    data = _json_object_after(text)
-    if not isinstance(data, dict):
-        return None
-    videos = data.get("videos")
-    candidates = []
-    if isinstance(videos, list):
-        for video in videos:
-            if not isinstance(video, dict):
-                continue
-            direct = normalizar_url(video.get("url", ""))
-            if direct.startswith(("http://", "https://")):
-                candidates.append((_quality(video), direct))
-    if candidates:
-        return max(candidates, key=lambda x: x[0])[1]
-    for key in ("ondemandHls", "ondemandDash"):
-        direct = normalizar_url(data.get(key, ""))
-        if direct.startswith(("http://", "https://")):
-            return direct
-    return None
+    """Extrae la variante OK.ru de mayor calidad usando su bloque metadata."""
+    url = normalizar_url(url)
+    host = (urlparse(url).hostname or "").lower().rstrip(".")
+    if not (host == "ok.ru" or host.endswith(".ok.ru")):
+        raise ValueError("La dirección no pertenece a ok.ru")
 
+    headers = {
+        "User-Agent": USER_AGENT,
+        "Referer": "https://ok.ru/",
+    }
+    response = requests.get(url, headers=headers, timeout=TIMEOUT)
+    if response.status_code != 200:
+        raise RuntimeError(f"OK.ru respondió HTTP {response.status_code}")
+
+    texto = html.unescape(response.text)
+    texto = texto.replace(r"\/", "/").replace(r"\u0026", "&")
+
+    match_meta = re.search(r'"metadata"\s*:\s*\{', texto, re.I)
+    if not match_meta:
+        raise RuntimeError(
+            "No se encontró el bloque metadata. El video puede ser privado o el HTML cambió."
+        )
+
+    start = match_meta.end() - 1
+    depth = 0
+    dentro_string = False
+    escape = False
+    end = -1
+
+    # Lee el objeto completo sin confundirse con llaves dentro de strings.
+    for i in range(start, len(texto)):
+        char = texto[i]
+        if dentro_string:
+            if escape:
+                escape = False
+            elif char == "\\":
+                escape = True
+            elif char == '"':
+                dentro_string = False
+            continue
+
+        if char == '"':
+            dentro_string = True
+        elif char == "{":
+            depth += 1
+        elif char == "}":
+            depth -= 1
+            if depth == 0:
+                end = i
+                break
+
+    if end == -1:
+        raise RuntimeError("El bloque metadata está incompleto.")
+
+    json_str = texto[start:end + 1]
+    try:
+        data = json.loads(json_str)
+    except json.JSONDecodeError:
+        # OK.ru puede incluir comas finales en el bloque embebido.
+        data = json.loads(re.sub(r",\s*([}\]])", r"\1", json_str))
+
+    videos = data.get("videos", [])
+    if not isinstance(videos, list) or not videos:
+        raise RuntimeError("No se encontraron variantes de video en metadata.")
+
+    niveles_por_nombre = {
+        "ultra": 7, "2160": 7, "4k": 7,
+        "quadhd": 6, "1440": 6,
+        "full_hd": 5, "fullhd": 5, "1080": 5,
+        "hd": 4, "720": 4,
+        "sd": 3, "480": 3,
+        "low": 2, "360": 2,
+        "lowest": 1, "240": 1,
+        "mobile": 0, "144": 0,
+    }
+
+    def numero(valor):
+        try:
+            return float(valor)
+        except (TypeError, ValueError):
+            return 0.0
+
+    def nivel_por_nombre(nombre):
+        if not isinstance(nombre, str):
+            return None
+        nombre = nombre.lower()
+        for clave, nivel in niveles_por_nombre.items():
+            if clave in nombre:
+                return nivel
+        return None
+
+    mejor_url = None
+    max_score = float("-inf")
+
+    for video in videos:
+        if not isinstance(video, dict):
+            continue
+        url_video = video.get("url")
+        if not isinstance(url_video, str):
+            continue
+        url_video = normalizar_url(url_video).strip()
+        if not url_video.startswith(("http://", "https://")):
+            continue
+
+        width = numero(video.get("width"))
+        height = numero(video.get("height"))
+        bitrate = numero(video.get("bitrate"))
+        score = (width * height) * 1000.0
+
+        tipo_raw = video.get("type")
+        try:
+            tipo_num = int(tipo_raw) if tipo_raw not in (None, "") else None
+        except (ValueError, TypeError):
+            tipo_num = None
+
+        if tipo_num is not None:
+            score += tipo_num * 1_000_000.0
+        else:
+            nivel = nivel_por_nombre(video.get("name"))
+            if nivel is not None:
+                score += nivel * 1_000_000.0
+
+        score += bitrate
+        if score > max_score:
+            max_score = score
+            mejor_url = url_video
+
+    if not mejor_url:
+        raise RuntimeError("No se encontró una URL de video válida.")
+    return mejor_url
 
 def _base_n(num, base, alphabet="0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"):
     if num == 0:
