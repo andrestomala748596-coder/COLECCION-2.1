@@ -21,11 +21,11 @@
     ],
     "METODO": "MANUAL",
     "URLS_DIRECTAS": [
-      "https://vd623.okcdn.ru/?expires=1797575109760&srcIp=74.235.123.8&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.22&type=7&sig=LMBURHg1Gns&ct=0&urls=176.112.172.11&clientType=0&zs=43&id=17368645176046&rjr=11&scl=5"
+      "https://vd623.okcdn.ru/?expires=1797601954958&srcIp=51.57.153.108&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.22&type=7&sig=A3AcwS_idEA&ct=0&urls=176.112.172.11&clientType=0&zs=43&id=17368645176046&rjr=11&scl=5"
     ],
-    "URL_DIRECTA": "https://vd623.okcdn.ru/?expires=1797575109760&srcIp=74.235.123.8&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.22&type=7&sig=LMBURHg1Gns&ct=0&urls=176.112.172.11&clientType=0&zs=43&id=17368645176046&rjr=11&scl=5",
+    "URL_DIRECTA": "https://vd623.okcdn.ru/?expires=1797601954958&srcIp=51.57.153.108&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.22&type=7&sig=A3AcwS_idEA&ct=0&urls=176.112.172.11&clientType=0&zs=43&id=17368645176046&rjr=11&scl=5",
     "_EXTRACTED_BY_URL": {
-      "https://ok.ru/video/15446472723182": "https://vd623.okcdn.ru/?expires=1797575109760&srcIp=74.235.123.8&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.22&type=7&sig=LMBURHg1Gns&ct=0&urls=176.112.172.11&clientType=0&zs=43&id=17368645176046&rjr=11&scl=5"
+      "https://ok.ru/video/15446472723182": "https://vd623.okcdn.ru/?expires=1797601954958&srcIp=51.57.153.108&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.22&type=7&sig=A3AcwS_idEA&ct=0&urls=176.112.172.11&clientType=0&zs=43&id=17368645176046&rjr=11&scl=5"
     }
   },
   {
@@ -107,11 +107,12 @@
       "https://69t.btv.mx/69T/32T/MOVLAT2024/Kung.Panda42024LAT.mp4"
     ],
     "METODO": "BUDTV",
-    "URLS_DIRECTAS": [],
-    "URL_DIRECTA": "",
-    "_EXTRACTED_BY_URL": {},
-    "_EXTRACTION_ERRORS": [
-      "No se pudo extraer y validar: https://69t.btv.mx/69T/32T/MOVLAT2024/Kung.Panda42024LAT.mp4"
-    ]
+    "URLS_DIRECTAS": [
+      "https://69t.btv.mx/69T/32T/MOVLAT2024/Kung.Panda42024LAT.mp4"
+    ],
+    "URL_DIRECTA": "https://69t.btv.mx/69T/32T/MOVLAT2024/Kung.Panda42024LAT.mp4",
+    "_EXTRACTED_BY_URL": {
+      "https://69t.btv.mx/69T/32T/MOVLAT2024/Kung.Panda42024LAT.mp4": "https://69t.btv.mx/69T/32T/MOVLAT2024/Kung.Panda42024LAT.mp4"
+    }
   }
 ]
