@@ -1,0 +1,31 @@
+[
+  {
+    "CATEGORIA": "BLEACH",
+    "TMDB_ID": 15575,
+    "ID_VIDEO": null,
+    "PLATAFORMA": "ok.ru",
+    "TITULO": "Bleach: Memorias de nadie",
+    "FECHA": "2006-12-16",
+    "PORTADA": "https://image.tmdb.org/t/p/w500/zRD0KfrIEyIneKUfumgsPl9fjo0.jpg",
+    "BACKDROP": "https://image.tmdb.org/t/p/w500/5VhdliaIS5Y4QQRDT0jpxfJQdfM.jpg",
+    "GENERO": "Fantasía, Animación, Ciencia ficción",
+    "RATING": 6.921,
+    "DURACION": 87,
+    "FRASE_PROMOCIONAL": "",
+    "SINOPSIS": "Después de regresar de la Sociedad de Almas y estando en el mundo humano, específicamente en la ciudad Karakura, Ichigo Kurosaki y Rukia Kuchiki son atacados por una gran cantidad de almas desconocidas. Mientras Ichigo y Rukia peleaban contra estos espíritus, aparece un shinigami llamado Senna, una chica de pelo morado y ojos anaranjados, quien destruye fácilmente a los espíritus con su shikai. Como Senna niega responder pregunta alguna por parte de Ichigo, se ve obligado a seguirla.",
+    "ACTORES": "  • 森田成一 (Ichigo Kurosaki (voice))\n  • Fumiko Orikasa (Rukia Kuchiki (voice))\n  • 斎藤千和 (Senna (voice))\n  • Rinko Kawakami (Soi Fon (voice))\n  • 奥田啓人 (Akon (voice))",
+    "DIRECTOR": "阿部記之",
+    "TRAILER": "No disponible",
+    "URLS": [
+      "https://ok.ru/video/3420701526542"
+    ],
+    "METODO": "MANUAL",
+    "_EXTRACTED_BY_URL": {
+      "https://ok.ru/video/3420701526542": "https://vd697.okcdn.ru/?expires=1798078475906&srcIp=168.61.6.65&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.13&type=4&sig=3W7w9LanPsI&ct=0&urls=95.163.35.40&clientType=0&zs=43&id=2152954333710&rjr=8"
+    },
+    "URLS_DIRECTAS": [
+      "https://vd697.okcdn.ru/?expires=1798078475906&srcIp=168.61.6.65&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.13&type=4&sig=3W7w9LanPsI&ct=0&urls=95.163.35.40&clientType=0&zs=43&id=2152954333710&rjr=8"
+    ],
+    "URL_DIRECTA": "https://vd697.okcdn.ru/?expires=1798078475906&srcIp=168.61.6.65&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.13&type=4&sig=3W7w9LanPsI&ct=0&urls=95.163.35.40&clientType=0&zs=43&id=2152954333710&rjr=8"
+  }
+]
