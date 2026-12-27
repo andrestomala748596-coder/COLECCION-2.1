@@ -20,12 +20,11 @@
       "https://ok.ru/video/3420701526542"
     ],
     "METODO": "MANUAL",
-    "_EXTRACTED_BY_URL": {
-      "https://ok.ru/video/3420701526542": "https://vd697.okcdn.ru/?expires=1798447839294&srcIp=20.120.158.36&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.13&type=4&sig=TVcZVSzQMZY&ct=0&urls=95.163.35.40&clientType=0&zs=43&id=2152954333710&rjr=8"
-    },
-    "URLS_DIRECTAS": [
-      "https://vd697.okcdn.ru/?expires=1798447839294&srcIp=20.120.158.36&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.13&type=4&sig=TVcZVSzQMZY&ct=0&urls=95.163.35.40&clientType=0&zs=43&id=2152954333710&rjr=8"
-    ],
-    "URL_DIRECTA": "https://vd697.okcdn.ru/?expires=1798447839294&srcIp=20.120.158.36&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.13&type=4&sig=TVcZVSzQMZY&ct=0&urls=95.163.35.40&clientType=0&zs=43&id=2152954333710&rjr=8"
+    "_EXTRACTED_BY_URL": {},
+    "URLS_DIRECTAS": [],
+    "URL_DIRECTA": "",
+    "_EXTRACTION_ERRORS": [
+      "No se pudo extraer y validar: https://ok.ru/video/3420701526542"
+    ]
   }
 ]
