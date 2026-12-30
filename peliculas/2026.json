@@ -48,13 +48,12 @@
       "https://ok.ru/video/15544357030638"
     ],
     "METODO": "MANUAL",
-    "URLS_DIRECTAS": [
-      "https://ok6-11.vkuser.net/?expires=1798644085203&srcIp=9.234.7.24&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=Ejl3YpXZOPk&ct=0&urls=176.112.172.31%3B95.163.35.119&clientType=0&zs=43&id=17537319635694&scl=5"
-    ],
-    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1798644085203&srcIp=9.234.7.24&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=Ejl3YpXZOPk&ct=0&urls=176.112.172.31%3B95.163.35.119&clientType=0&zs=43&id=17537319635694&scl=5",
-    "_EXTRACTED_BY_URL": {
-      "https://ok.ru/video/15544357030638": "https://ok6-11.vkuser.net/?expires=1798644085203&srcIp=9.234.7.24&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=Ejl3YpXZOPk&ct=0&urls=176.112.172.31%3B95.163.35.119&clientType=0&zs=43&id=17537319635694&scl=5"
-    }
+    "URLS_DIRECTAS": [],
+    "URL_DIRECTA": "",
+    "_EXTRACTED_BY_URL": {},
+    "_EXTRACTION_ERRORS": [
+      "No se pudo extraer y validar: https://ok.ru/video/15544357030638"
+    ]
   },
   {
     "CATEGORIA": "2026",
@@ -191,13 +190,12 @@
       "https://ok.ru/video/15153776757486"
     ],
     "METODO": "MANUAL",
-    "URLS_DIRECTAS": [
-      "https://ok6-11.vkuser.net/?expires=1798644093721&srcIp=9.234.7.24&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=bDfOAM3tB6I&ct=0&urls=178.237.23.7%3B176.112.172.9&clientType=0&zs=43&id=16861860268782"
-    ],
-    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1798644093721&srcIp=9.234.7.24&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=bDfOAM3tB6I&ct=0&urls=178.237.23.7%3B176.112.172.9&clientType=0&zs=43&id=16861860268782",
-    "_EXTRACTED_BY_URL": {
-      "https://ok.ru/video/15153776757486": "https://ok6-11.vkuser.net/?expires=1798644093721&srcIp=9.234.7.24&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=bDfOAM3tB6I&ct=0&urls=178.237.23.7%3B176.112.172.9&clientType=0&zs=43&id=16861860268782"
-    }
+    "URLS_DIRECTAS": [],
+    "URL_DIRECTA": "",
+    "_EXTRACTED_BY_URL": {},
+    "_EXTRACTION_ERRORS": [
+      "No se pudo extraer y validar: https://ok.ru/video/15153776757486"
+    ]
   },
   {
     "CATEGORIA": "2026",
@@ -221,11 +219,11 @@
     ],
     "METODO": "MANUAL",
     "URLS_DIRECTAS": [
-      "https://ok6-11.vkuser.net/?expires=1798644096610&srcIp=9.234.7.24&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=C33GCqZnOdM&ct=0&urls=178.237.23.30%3B95.163.35.124&clientType=0&zs=43&id=17348783639278&scl=5"
+      "https://ok6-11.vkuser.net/?expires=1798675029176&srcIp=20.109.90.155&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=YHxM2EJMWt0&ct=0&urls=178.237.23.30%3B95.163.35.124&clientType=0&zs=43&id=17348783639278&scl=5"
     ],
-    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1798644096610&srcIp=9.234.7.24&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=C33GCqZnOdM&ct=0&urls=178.237.23.30%3B95.163.35.124&clientType=0&zs=43&id=17348783639278&scl=5",
+    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1798675029176&srcIp=20.109.90.155&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=YHxM2EJMWt0&ct=0&urls=178.237.23.30%3B95.163.35.124&clientType=0&zs=43&id=17348783639278&scl=5",
     "_EXTRACTED_BY_URL": {
-      "https://ok.ru/video/15434395880174": "https://ok6-11.vkuser.net/?expires=1798644096610&srcIp=9.234.7.24&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=C33GCqZnOdM&ct=0&urls=178.237.23.30%3B95.163.35.124&clientType=0&zs=43&id=17348783639278&scl=5"
+      "https://ok.ru/video/15434395880174": "https://ok6-11.vkuser.net/?expires=1798675029176&srcIp=20.109.90.155&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=YHxM2EJMWt0&ct=0&urls=178.237.23.30%3B95.163.35.124&clientType=0&zs=43&id=17348783639278&scl=5"
     }
   },
   {
@@ -250,11 +248,11 @@
     ],
     "METODO": "MANUAL",
     "URLS_DIRECTAS": [
-      "https://vd700.okcdn.ru/?expires=1798644099469&srcIp=9.234.7.24&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=3&sig=KGH99OaJUqw&ct=0&urls=185.226.55.121&clientType=0&zs=43&id=9154289863255&rjr=8"
+      "https://vd700.okcdn.ru/?expires=1798675031350&srcIp=20.109.90.155&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=3&sig=de7goL41XZ4&ct=0&urls=185.226.55.121&clientType=0&zs=43&id=9154289863255&rjr=8"
     ],
-    "URL_DIRECTA": "https://vd700.okcdn.ru/?expires=1798644099469&srcIp=9.234.7.24&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=3&sig=KGH99OaJUqw&ct=0&urls=185.226.55.121&clientType=0&zs=43&id=9154289863255&rjr=8",
+    "URL_DIRECTA": "https://vd700.okcdn.ru/?expires=1798675031350&srcIp=20.109.90.155&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=3&sig=de7goL41XZ4&ct=0&urls=185.226.55.121&clientType=0&zs=43&id=9154289863255&rjr=8",
     "_EXTRACTED_BY_URL": {
-      "http://ok.ru/video/10286778747479": "https://vd700.okcdn.ru/?expires=1798644099469&srcIp=9.234.7.24&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=3&sig=KGH99OaJUqw&ct=0&urls=185.226.55.121&clientType=0&zs=43&id=9154289863255&rjr=8"
+      "http://ok.ru/video/10286778747479": "https://vd700.okcdn.ru/?expires=1798675031350&srcIp=20.109.90.155&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=3&sig=de7goL41XZ4&ct=0&urls=185.226.55.121&clientType=0&zs=43&id=9154289863255&rjr=8"
     }
   },
   {
@@ -335,11 +333,11 @@
     ],
     "METODO": "MANUAL",
     "URLS_DIRECTAS": [
-      "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=BjpJkx4pJpLYOH136kFouA%3D%3D%2C1798644107"
+      "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=jPpVIYNM7QAGnywcEaECqQ%3D%3D%2C1798675038"
     ],
-    "URL_DIRECTA": "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=BjpJkx4pJpLYOH136kFouA%3D%3D%2C1798644107",
+    "URL_DIRECTA": "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=jPpVIYNM7QAGnywcEaECqQ%3D%3D%2C1798675038",
     "_EXTRACTED_BY_URL": {
-      "https://www.tokyvideo.com/es/video/gigimadagascar-3-los-fugitivos-2012-latino-3": "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=BjpJkx4pJpLYOH136kFouA%3D%3D%2C1798644107"
+      "https://www.tokyvideo.com/es/video/gigimadagascar-3-los-fugitivos-2012-latino-3": "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=jPpVIYNM7QAGnywcEaECqQ%3D%3D%2C1798675038"
     }
   },
   {
@@ -450,12 +448,12 @@
     ],
     "METODO": "MANUAL",
     "_EXTRACTED_BY_URL": {
-      "https://www.tokyvideo.com/es/video/la-cabra-que-cambio-el-juego-goat": "https://cdnst97.tokyvideo.com/videos/898/898196/mp4/3152acc8b75c6e15fc80a3843767f4c254daf48076fdf940d72fd2a4a96da77b.mp4?secure=w70kM5WNvqJefFjKop21bw%3D%3D%2C1798644353"
+      "https://www.tokyvideo.com/es/video/la-cabra-que-cambio-el-juego-goat": "https://cdnst97.tokyvideo.com/videos/898/898196/mp4/3152acc8b75c6e15fc80a3843767f4c254daf48076fdf940d72fd2a4a96da77b.mp4?secure=R3EDu8AdzPXyotBpD_wugA%3D%3D%2C1798675268"
     },
     "URLS_DIRECTAS": [
-      "https://cdnst97.tokyvideo.com/videos/898/898196/mp4/3152acc8b75c6e15fc80a3843767f4c254daf48076fdf940d72fd2a4a96da77b.mp4?secure=w70kM5WNvqJefFjKop21bw%3D%3D%2C1798644353"
+      "https://cdnst97.tokyvideo.com/videos/898/898196/mp4/3152acc8b75c6e15fc80a3843767f4c254daf48076fdf940d72fd2a4a96da77b.mp4?secure=R3EDu8AdzPXyotBpD_wugA%3D%3D%2C1798675268"
     ],
-    "URL_DIRECTA": "https://cdnst97.tokyvideo.com/videos/898/898196/mp4/3152acc8b75c6e15fc80a3843767f4c254daf48076fdf940d72fd2a4a96da77b.mp4?secure=w70kM5WNvqJefFjKop21bw%3D%3D%2C1798644353"
+    "URL_DIRECTA": "https://cdnst97.tokyvideo.com/videos/898/898196/mp4/3152acc8b75c6e15fc80a3843767f4c254daf48076fdf940d72fd2a4a96da77b.mp4?secure=R3EDu8AdzPXyotBpD_wugA%3D%3D%2C1798675268"
   },
   {
     "CATEGORIA": "2026",
